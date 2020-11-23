@@ -1,4 +1,4 @@
-#Welcome to the TipCalculator wiki!
+# Welcome to the TipCalculator wiki!
 Here you will find FAQ, a project roadmap, and project updates as I continue to work on the project.
 
 ## Additional Details
