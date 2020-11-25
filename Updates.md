@@ -1,10 +1,10 @@
 # Updates on the TipCalc Project
 
 ## November 23, 2020
--Created git repository and initial commit with the prototype of the functionality of the app using Java's Scanner class
--Updated README
--Implemented prototype using Objects to cut down on code in the main method
+* Created git repository and initial commit with the prototype of the functionality of the app using Java's Scanner class
+* Updated README
+* Implemented prototype using Objects to cut down on code in the main method
 
 ## November 24, 2020
--Created App Icon and marketing material for TipCalc as well as AUG-Apps Marketing material
--Created the TipCalc swift project (Development started, going smoothly)
+* Created App Icon and marketing material for TipCalc as well as AUG-Apps Marketing material
+* Created the TipCalc swift project (Development started, going smoothly)
