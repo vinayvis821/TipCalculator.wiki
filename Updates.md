@@ -8,3 +8,7 @@
 ## November 24, 2020
 * Created App Icon and marketing material for TipCalc as well as AUG-Apps Marketing material
 * Created the TipCalc swift project (Development started, going smoothly)
+
+## November 25, 2020
+* Created general use license for repo and committed to project
+* Updated Tip Calc App Icon and marketing material
