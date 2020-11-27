@@ -12,3 +12,9 @@
 ## November 25, 2020
 * Created general use license for repo and committed to project
 * Updated Tip Calc App Icon and marketing material
+
+## November 26, 2020
+* Happy Thanksgiving! Updates and development will continue tomorrow!
+
+## November 27, 2020
+* Devlopment continued on the swift side
