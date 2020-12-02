@@ -3,5 +3,3 @@ Here you will find FAQ, a project roadmap, and project updates as I continue to 
 
 ## Additional Details
 As always, please don't hesitate to reach out with any ideas or suggestions of your own!
-
-_-vinayvis821_
