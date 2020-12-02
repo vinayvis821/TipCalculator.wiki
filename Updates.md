@@ -17,4 +17,8 @@
 * Happy Thanksgiving! Updates and development will continue tomorrow!
 
 ## November 27, 2020
-* Devlopment continued on the swift side
+* Development continued on the swift side
+
+## December 1, 2020
+* Apologies for no updates until now :(
+* Development continued on the swift side (will post screenshots asap)
